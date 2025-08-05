@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 57
+names: ['anchor', 'apple', 'babybottle', 'bird', 'bomb', 'cactus', 'candle', 'carrot', 'cat', 'cheese', 'clock', 'clown', 'dinosaur', 'dog', 'dolphin', 'dragon', 'exclamationpoint', 'eye', 'fire', 'flower', 'fourleafclover', 'ghost', 'greensplats', 'hammer', 'hand', 'heart', 'icecube', 'igloo', 'key', 'knight', 'ladybug', 'leaf', 'lightbulb', 'lightning', 'lips', 'lock', 'moon', 'pencil', 'questionmark', 'scarecrow', 'scissors', 'skull', 'snowflake', 'snowman', 'spider', 'spiderweb', 'stopsign', 'sun', 'sunglasses', 'target', 'taxi', 'tortoise', 'trebleclef', 'tree', 'water', 'yinyang', 'zebra']
+
+roboflow:
+  workspace: spot-it
+  project: spot-it-vy4hp
+  version: 2
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/spot-it/spot-it-vy4hp/dataset/2
